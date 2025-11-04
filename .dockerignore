@@ -1,0 +1,6 @@
+.git
+.gitignore
+.dockerignore
+.DS_Store
+Dockerfile
+__pycache__
